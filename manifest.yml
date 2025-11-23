@@ -12,4 +12,3 @@ applications:
     health-check-type: http
     health-check-http-endpoint: /health
     timeout: 60
-    

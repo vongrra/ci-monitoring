@@ -25,7 +25,17 @@ venv/
 env/
 ENV/
 .venv/
+
+# Environment variables (contains sensitive data)
 .env
+.env.*
+!.env.example
+!env.example
+
+# Manifest files with credentials (never commit these)
+manifest-with-secrets.yml
+manifest-*.yml
+!manifest.yml
 
 # IDE
 .vscode/

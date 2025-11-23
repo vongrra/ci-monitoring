@@ -24,6 +24,8 @@ A Flask-based web service deployed on SAP BTP (Business Technology Platform) tha
 | `/api` | GET | Always returns JSON response |
 | `/health` | GET | Service health check |
 | `/bigjson` | GET | Performance test with large JSON payload |
+| `/submit-form` | POST | Submit name/date form and make OAuth 2.0 OData API call |
+| `/config` | GET | Show configuration status (OAuth/OData setup) |
 
 ## 🛠️ Local Development
 
