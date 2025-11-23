@@ -1,0 +1,15 @@
+---
+applications:
+  - name: my-python-service
+    memory: 256M
+    instances: 1
+    random-route: true
+    buildpacks:
+      - python_buildpack
+    command: python app.py
+    env:
+      PYTHONUNBUFFERED: true
+    health-check-type: http
+    health-check-http-endpoint: /health
+    timeout: 60
+    
